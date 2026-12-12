@@ -6,6 +6,7 @@
 - Project Scope: A Convolutional Neural Network (CNN) pipeline built with TensorFlow/Keras, OpenCV, and Tkinter to classify handwritten digits (`0`–`9`) trained on the MNIST dataset.
 
 ## Project Structure
+```text
 handwritten-digit-recognition/
 ├── train.py          # Trains the CNN, evaluates on MNIST test set, saves model & confusion matrix
 ├── predict.py        # Loads the saved model and runs inference on an input digit image
@@ -14,7 +15,7 @@ handwritten-digit-recognition/
 └── model/
     ├── digit_cnn.keras       # Saved Keras CNN model
     └── confusion_matrix.png  # Evaluation confusion matrix plot
-
+```
 
 ## Model Architecture & Pipeline
 
@@ -36,8 +37,6 @@ handwritten-digit-recognition/
 
 
 ## Setup & Installation
-
-cd "E:\CODTECH internship\handwritten-digit-recognition"
 python -m pip install tensorflow matplotlib scikit-learn opencv-python pillow
 
 ## Usage
